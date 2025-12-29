@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>経費レシート自動分類</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#4CAF50">
+
+</head>
+<body>
+  <div class="container">
+    <h1>経費レシート自動分類</h1>
+    </div>
+    <p>
+      レシートを撮影してアップロードすると、<br>
+      確定申告用の経費に分類します。
+    </p>
+
+    <input type="file" id="receiptImage" accept="image/*" />
+
+    <button id="analyzeBtn">解析する</button>
+
+    <div id="preview"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
